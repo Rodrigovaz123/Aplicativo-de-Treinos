@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "agora-vai",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "C:/Users/rodrigo.vaz/Downloads/AGORA-VAI/preview", "-l", "3004"],
+      "port": 3004
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+AGORA VAI - app de treino de musculação
+
+ARQUIVOS
+1) agora-vai-sem-ia.html
+   Versão que funciona sozinha, sem IA e sem conta no Claude.
+   Gera treino por regras (objetivo, nível, dias, equipamento, lesões),
+   troca de exercícios, séries, histórico de cargas, medidas, peso, água,
+   dieta com tabela de alimentos, backup e tema claro/escuro.
+   Como usar: copie o arquivo para o celular e abra no navegador (Chrome/Safari),
+   ou hospede em qualquer site e abra o link.
+   Observação: o botão de vídeo abre uma busca no YouTube (precisa de internet).
+   Alguns navegadores não salvam dados quando o arquivo é aberto direto do aparelho.
+   Hospedado em um site, os dados ficam salvos normalmente.
+
+2) agora-vai-com-ia.html
+   Versão completa, com treino, troca de exercício e dieta geradas por IA.
+   As funções de IA só funcionam quando a página é publicada dentro do Claude.
+   Como usar: envie este arquivo em um chat do Claude e peça
+   "publique este arquivo como artefato, mantendo as funções de IA".
+   Depois compartilhe o link gerado.
+
+DADOS
+Os dados de cada pessoa ficam apenas no aparelho dela.
+Use Perfil > Backup para exportar e importar os dados.
+
+APK
+Qualquer uma das duas versões pode ser empacotada como APK por um desenvolvedor
+(ex.: Capacitor). Só a versão sem IA funciona fora do Claude.

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Turbo Racer - Top Down Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Touch controls para mobile -->
+    <div id="touchControls" class="touch-controls hidden">
+        <div class="touch-dpad">
+            <button id="btnUp" class="touch-btn" data-dir="up">▲</button>
+            <div class="touch-row">
+                <button id="btnLeft" class="touch-btn" data-dir="left">◄</button>
+                <button id="btnRight" class="touch-btn" data-dir="right">►</button>
+            </div>
+            <button id="btnDown" class="touch-btn" data-dir="down">▼</button>
+        </div>
+        <button id="btnBoost" class="touch-btn boost-btn" data-action="boost">BOOST</button>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hud hidden">
+        <div class="hud-row">
+            <div class="hud-item">
+                <span class="hud-label">VOLTA</span>
+                <span id="lapCount" class="hud-value">1/3</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">TEMPO</span>
+                <span id="lapTime" class="hud-value">00:00.000</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">SCORE</span>
+                <span id="score" class="hud-value">0</span>
+            </div>
+        </div>
+        <div class="hud-row">
+            <div id="powerupIndicator" class="powerup-indicator hidden">
+                <span id="powerupIcon"></span>
+                <span id="powerupTimer"></span>
+            </div>
+            <div id="shieldIndicator" class="shield-indicator hidden">🛡 ESCUDO</div>
+        </div>
+        <canvas id="minimap" class="minimap" width="150" height="150"></canvas>
+    </div>
+
+    <!-- Menus -->
+    <div id="startMenu" class="menu">
+        <h1>TURBO RACER</h1>
+        <p class="subtitle">Corrida Top-Down</p>
+        <button id="startBtn" class="menu-btn">INICIAR JOGO</button>
+        <div class="controls-info">
+            <h3>Controles</h3>
+            <div class="key-row"><kbd>W</kbd> <kbd>↑</kbd> Acelerar</div>
+            <div class="key-row"><kbd>S</kbd> <kbd>↓</kbd> Frear / Ré</div>
+            <div class="key-row"><kbd>A</kbd> <kbd>←</kbd> Virar Esquerda</div>
+            <div class="key-row"><kbd>D</kbd> <kbd>→</kbd> Virar Direita</div>
+            <div class="key-row"><kbd>Espaço</kbd> Boost</div>
+            <p class="mobile-hint">No mobile: use os botões na tela</p>
+        </div>
+        <div id="highScore" class="high-score hidden">Melhor: <span id="highScoreValue">0</span></div>
+    </div>
+
+    <div id="pauseMenu" class="menu hidden">
+        <h2>PAUSADO</h2>
+        <button id="resumeBtn" class="menu-btn">CONTINUAR</button>
+        <button id="restartBtn" class="menu-btn">REINICIAR</button>
+        <button id="quitBtn" class="menu-btn">SAIR</button>
+    </div>
+
+    <div id="gameOverMenu" class="menu hidden">
+        <h2 id="gameOverTitle">FIM DE JOGO</h2>
+        <p id="finalScore">Score: 0</p>
+        <p id="bestLap">Melhor Volta: --:--.---</p>
+        <button id="playAgainBtn" class="menu-btn">JOGAR NOVAMENTE</button>
+        <button id="backMenuBtn" class="menu-btn">MENU PRINCIPAL</button>
+    </div>
+
+    <div id="levelCompleteMenu" class="menu hidden">
+        <h2>NÍVEL CONCLUÍDO!</h2>
+        <p id="levelTime">Tempo: 00:00.000</p>
+        <p id="levelScore">Pontos: 0</p>
+        <button id="nextLevelBtn" class="menu-btn">PRÓXIMO NÍVEL</button>
+    </div>
+
+    <div id="victoryMenu" class="menu hidden">
+        <h1>🏆 VITÓRIA! 🏆</h1>
+        <p>Você completou todos os níveis!</p>
+        <p id="totalTime">Tempo Total: 00:00.000</p>
+        <p id="totalScore">Score Final: 0</p>
+        <button id="victoryRestartBtn" class="menu-btn">JOGAR NOVAMENTE</button>
+        <button id="victoryMenuBtn" class="menu-btn">MENU PRINCIPAL</button>
+    </div>
+
+    <script type="module" src="js/main.js?v=2"></script>
+</body>
+</html>
